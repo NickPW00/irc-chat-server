@@ -5,6 +5,8 @@
 {magenta}{negrito}  ╚██████╗██║  ██║██║  ██║   ██║
 {magenta}{negrito}   ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝{reset}
 
+TESTE SE ISSO APARECER O DEPLOY FUNFONO
+
   {amarelo}Bem-vindo(a) ao {negrito}{servidor}{reset}
   {cinza}{data} · {hora} · {online} usuário(s) online · porta {porta}{reset}
   {cinza}─────────────────────────────────────────────{reset}
