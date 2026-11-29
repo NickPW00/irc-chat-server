@@ -18,4 +18,4 @@ jobs:
           printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new "$VPS_USER@$VPS_HOST" \
-            "cd /home/$VPS_USER/chat_irc && git fetch origin && git checkout -B '$BRANCH' 'origin/$BRANCH' && sudo systemctl restart irc_chat"
+            "cd /home/$VPS_USER/irc-chat-server && git fetch origin && git checkout -B '$BRANCH' 'origin/$BRANCH' && sudo systemctl restart irc_chat"
