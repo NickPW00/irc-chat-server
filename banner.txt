@@ -47,6 +47,12 @@
 ⠀⠀⠀⠀⠀⣸⣿⣿⠀⠀⠀⣼⣷⣴⣿⣿⡿⠘⣿⣿⣿⣿⣿⣿⡟⠀⢸⣿⣿⣿⣿⡿⢸⣿⣿⡇⣼⣿⣿⣤⣤⡄⠀⢸⣿⣿⠁⠀⠀⠀⣿⣿⡏⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⣿⣿⡿⠀⠀⠘⠿⢿⣿⡿⠟⠁⠀⠘⠿⣿⣿⠿⠋⠀⠀⠀⠹⢿⣿⡿⠇⢸⣿⣿⠃⣿⣿⣿⣿⣿⠀⠀⣾⣿⣿⠀⠀⠀⢠⣿⣿⡇⠀⠀⠀⠀⠀{reset}⠀⠀
 
+{ciano}{negrito}   ██████╗██╗  ██╗ █████╗ ████████╗
+{ciano}{negrito}  ██╔════╝██║  ██║██╔══██╗╚══██╔══╝
+{azul}{negrito}  ██║     ███████║███████║   ██║
+{azul}{negrito}  ██║     ██╔══██║██╔══██║   ██║
+{magenta}{negrito}  ╚██████╗██║  ██║██║  ██║   ██║
+{magenta}{negrito}   ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝{reset}
 
   {amarelo}Bem-vindo(a) ao {negrito}{servidor}{reset}
   {cinza}{data} · {hora} · {online} usuário(s) online · porta {porta}{reset}
